@@ -1,0 +1,78 @@
+.light-navbar {
+    position: relative;
+    box-sizing: border-box;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 16px;
+    background: #eeeedb;
+    color: black;
+}
+
+.navbar {
+    position: relative;
+    box-sizing: border-box;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 16px;
+    background: rgba(34, 34, 34, 0.85);
+    color: white;
+}
+body{
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-link {
+  font-weight: 500;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #4687d6;
+}
+
+button {
+    margin: 5px;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 200px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #007bff, #00d4ff);
+    color: white;
+    font-size: 22px;
+    transition: 0.3s;
+    outline: none;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #0056b3, #0099ff);
+    transform: scale(1.05);
+}
+
+button:focus {
+    outline: none;
+    box-shadow: none;
+}

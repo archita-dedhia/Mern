@@ -1,0 +1,4 @@
+*.zip 
+*pass* 
+*key* 
+.env
